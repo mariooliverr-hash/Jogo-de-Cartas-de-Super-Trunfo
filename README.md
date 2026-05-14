@@ -1,0 +1,1 @@
+# Jogo-de-Cartas-de-Super-Trunfo
