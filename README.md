@@ -119,4 +119,4 @@ Projeto desenvolvido como trabalho prático universitário, com foco em:
 
 - Os valores de PIB devem ser inseridos em **bilhões de reais**.
 - O campo "Área" deve ser informado em **km²**.
-- O código foi desenvolvido com fins educacionais e pode conter pontos de melhoria para uso em produção.
+- O código foi desenvolvido com fins educacionais e pode conter pontos de melhoria.
